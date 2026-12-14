@@ -1,0 +1,85 @@
+{
+  "table_id": "TBL-bc89c40a20ee",
+  "original_document_id": "DOC-49e4190f4271620b",
+  "original_filename": "kerala_floods_2018_memorandum_1.pdf",
+  "page_number": 16,
+  "extractor_used": "pymupdf_native_find_tables",
+  "approval_status": "requires_human_review",
+  "evidence_nature": "structured_table_derived_evidence",
+  "headers": [
+    "District",
+    "",
+    "",
+    "Total Cost in lakhs",
+    "",
+    ""
+  ],
+  "rows": [
+    {
+      "District": "",
+      "col_2": "Thiruvananthapuram",
+      "col_3": "",
+      "Total Cost in lakhs": "",
+      "col_5": "0",
+      "col_6": ""
+    },
+    {
+      "District": "Kollam",
+      "col_2": "",
+      "col_3": "",
+      "Total Cost in lakhs": "0",
+      "col_5": "",
+      "col_6": ""
+    },
+    {
+      "District": "",
+      "col_2": "Alappuzha",
+      "col_3": "",
+      "Total Cost in lakhs": "",
+      "col_5": "200",
+      "col_6": ""
+    },
+    {
+      "District": "Kottayam",
+      "col_2": "",
+      "col_3": "",
+      "Total Cost in lakhs": "2.66",
+      "col_5": "",
+      "col_6": ""
+    },
+    {
+      "District": "",
+      "col_2": "Pathanamthitta",
+      "col_3": "",
+      "Total Cost in lakhs": "",
+      "col_5": "0",
+      "col_6": ""
+    },
+    {
+      "District": "Idukki",
+      "col_2": "",
+      "col_3": "",
+      "Total Cost in lakhs": "0",
+      "col_5": "",
+      "col_6": ""
+    },
+    {
+      "District": "",
+      "col_2": "Ernakulam",
+      "col_3": "",
+      "Total Cost in lakhs": "",
+      "col_5": "0.133",
+      "col_6": ""
+    }
+  ],
+  "qualifiers": {
+    "currency": "not_detected",
+    "units": "not_detected",
+    "financial_year": "not_specified",
+    "allocation_or_expenditure": "unspecified",
+    "estimate_or_approved": "unspecified",
+    "location_hint": "Ernakulam",
+    "footnotes_present": "none_detected"
+  },
+  "limitations": "Automated table extraction requires human verification of financial figures, units, and multi-page continuity."
+}

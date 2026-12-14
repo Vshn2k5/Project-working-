@@ -1,0 +1,133 @@
+{
+  "table_id": "TBL-bf7614b0d02b",
+  "original_document_id": "DOC-49e4190f4271620b",
+  "original_filename": "kerala_floods_2018_memorandum_1.pdf",
+  "page_number": 20,
+  "extractor_used": "pymupdf_native_find_tables",
+  "approval_status": "requires_human_review",
+  "evidence_nature": "structured_table_derived_evidence",
+  "headers": [
+    "District",
+    "",
+    "Cost (in lakhs)",
+    "",
+    ""
+  ],
+  "rows": [
+    {
+      "District": "",
+      "col_2": "Thiruvananthapuram",
+      "Cost (in lakhs)": "",
+      "col_4": "100.71",
+      "col_5": ""
+    },
+    {
+      "District": "Kollam",
+      "col_2": "",
+      "Cost (in lakhs)": "90.76",
+      "col_4": "",
+      "col_5": ""
+    },
+    {
+      "District": "",
+      "col_2": "Pathanamthitta",
+      "Cost (in lakhs)": "",
+      "col_4": "272.59",
+      "col_5": ""
+    },
+    {
+      "District": "Alappuzha",
+      "col_2": "",
+      "Cost (in lakhs)": "116.91",
+      "col_4": "",
+      "col_5": ""
+    },
+    {
+      "District": "",
+      "col_2": "Kottayam",
+      "Cost (in lakhs)": "",
+      "col_4": "127.92",
+      "col_5": ""
+    },
+    {
+      "District": "Idukki",
+      "col_2": "",
+      "Cost (in lakhs)": "228.98",
+      "col_4": "",
+      "col_5": ""
+    },
+    {
+      "District": "",
+      "col_2": "Ernakulam",
+      "Cost (in lakhs)": "",
+      "col_4": "250.99",
+      "col_5": ""
+    },
+    {
+      "District": "Thrissur",
+      "col_2": "",
+      "Cost (in lakhs)": "144.70",
+      "col_4": "",
+      "col_5": ""
+    },
+    {
+      "District": "",
+      "col_2": "Palakkad",
+      "Cost (in lakhs)": "",
+      "col_4": "302.12",
+      "col_5": ""
+    },
+    {
+      "District": "Malappuram",
+      "col_2": "",
+      "Cost (in lakhs)": "283.30",
+      "col_4": "",
+      "col_5": ""
+    },
+    {
+      "District": "",
+      "col_2": "Kozhikode",
+      "Cost (in lakhs)": "",
+      "col_4": "337.76",
+      "col_5": ""
+    },
+    {
+      "District": "Wayanad",
+      "col_2": "",
+      "Cost (in lakhs)": "42.30",
+      "col_4": "",
+      "col_5": ""
+    },
+    {
+      "District": "",
+      "col_2": "Kannur",
+      "Cost (in lakhs)": "",
+      "col_4": "262.72",
+      "col_5": ""
+    },
+    {
+      "District": "Kasargode",
+      "col_2": "",
+      "Cost (in lakhs)": "271.88",
+      "col_4": "",
+      "col_5": ""
+    },
+    {
+      "District": "",
+      "col_2": "Total",
+      "Cost (in lakhs)": "",
+      "col_4": "2833.64",
+      "col_5": ""
+    }
+  ],
+  "qualifiers": {
+    "currency": "not_detected",
+    "units": "Km",
+    "financial_year": "not_specified",
+    "allocation_or_expenditure": "unspecified",
+    "estimate_or_approved": "unspecified",
+    "location_hint": "Ernakulam",
+    "footnotes_present": "none_detected"
+  },
+  "limitations": "Automated table extraction requires human verification of financial figures, units, and multi-page continuity."
+}

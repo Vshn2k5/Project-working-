@@ -1,0 +1,112 @@
+{
+  "table_id": "TBL-f70ff98eaabd",
+  "original_document_id": "DOC-49e4190f4271620b",
+  "original_filename": "kerala_floods_2018_memorandum_1.pdf",
+  "page_number": 4,
+  "extractor_used": "pymupdf_native_find_tables",
+  "approval_status": "requires_human_review",
+  "evidence_nature": "structured_table_derived_evidence",
+  "headers": [
+    "District",
+    "Station Name",
+    "Actual Rainfall (mm)",
+    "Normal Rainfall (mm)",
+    "Departure (%)"
+  ],
+  "rows": [
+    {
+      "District": "Kannur",
+      "Station Name": "Kannur",
+      "Actual Rainfall (mm)": "1852.71",
+      "Normal Rainfall (mm)": "1934.2",
+      "Departure (%)": "-4.21"
+    },
+    {
+      "District": "",
+      "Station Name": "Taliparamba",
+      "Actual Rainfall (mm)": "1881.1",
+      "Normal Rainfall (mm)": "1934.2",
+      "Departure (%)": "-2.75"
+    },
+    {
+      "District": "",
+      "Station Name": "Thalasserry",
+      "Actual Rainfall (mm)": "1771.5",
+      "Normal Rainfall (mm)": "1934.2",
+      "Departure (%)": "-8.41"
+    },
+    {
+      "District": "",
+      "Station Name": "Irikkur",
+      "Actual Rainfall (mm)": "2412",
+      "Normal Rainfall (mm)": "1934.2",
+      "Departure (%)": "12.76"
+    },
+    {
+      "District": "Kasargod",
+      "Station Name": "Hosdurg",
+      "Actual Rainfall (mm)": "1790.3",
+      "Normal Rainfall (mm)": "2139.1",
+      "Departure (%)": "-16.31"
+    },
+    {
+      "District": "",
+      "Station Name": "Kudulu",
+      "Actual Rainfall (mm)": "1873.9",
+      "Normal Rainfall (mm)": "2139.1",
+      "Departure (%)": "-12.40"
+    },
+    {
+      "District": "Kozhikode",
+      "Station Name": "Kozhikode",
+      "Actual Rainfall (mm)": "1688.4",
+      "Normal Rainfall (mm)": "1878.8",
+      "Departure (%)": "-10.13"
+    },
+    {
+      "District": "",
+      "Station Name": "Vadakara",
+      "Actual Rainfall (mm)": "3081.4",
+      "Normal Rainfall (mm)": "1878.8",
+      "Departure (%)": "64.01"
+    },
+    {
+      "District": "",
+      "Station Name": "Quilandy",
+      "Actual Rainfall (mm)": "1484",
+      "Normal Rainfall (mm)": "1878.8",
+      "Departure (%)": "-21.01"
+    },
+    {
+      "District": "Wayanad",
+      "Station Name": "Mananthavady",
+      "Actual Rainfall (mm)": "2004.4",
+      "Normal Rainfall (mm)": "1836",
+      "Departure (%)": "9.17"
+    },
+    {
+      "District": "",
+      "Station Name": "Vythiri",
+      "Actual Rainfall (mm)": "2823.1",
+      "Normal Rainfall (mm)": "1836",
+      "Departure (%)": "53.76"
+    },
+    {
+      "District": "",
+      "Station Name": "Ambalavayal",
+      "Actual Rainfall (mm)": "1159.9",
+      "Normal Rainfall (mm)": "1836",
+      "Departure (%)": "-36.82"
+    }
+  ],
+  "qualifiers": {
+    "currency": "not_detected",
+    "units": "mm",
+    "financial_year": "not_specified",
+    "allocation_or_expenditure": "unspecified",
+    "estimate_or_approved": "unspecified",
+    "location_hint": "Ernakulam, Kerala",
+    "footnotes_present": "none_detected"
+  },
+  "limitations": "Automated table extraction requires human verification of financial figures, units, and multi-page continuity."
+}

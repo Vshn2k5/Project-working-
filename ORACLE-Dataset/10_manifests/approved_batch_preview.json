@@ -1,0 +1,54 @@
+{
+  "mode": "preview",
+  "generated_at": "2026-12-04T03:09:29+00:00",
+  "approved_documents_count": 1,
+  "llm_provider_available": false,
+  "llm_status": "provider_config_or_unavailable:ValueError:No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
+  "embedding_cache_hits": 6,
+  "embedding_cache_misses": 0,
+  "documents": [
+    {
+      "document_id": "DOC-27947c0134900a9f",
+      "original_document_id": "DOC-e0f6bf43b9108642",
+      "file": "DOC-e0f6bf43b9108642_B001_p018-020.pdf",
+      "duplicate_check": {
+        "classification": "NEW_DOCUMENT",
+        "should_skip_reingestion": false,
+        "matched_document_ids": [],
+        "reason": "No matching existing document hash or version family found."
+      },
+      "chunk_count": 6,
+      "cached_extractions_available": 0,
+      "proposed_entities": 0,
+      "proposed_relationships": 0,
+      "proposed_claims": 0,
+      "proposed_evidence": 0,
+      "llm_available_for_uncached_chunks": false
+    }
+  ],
+  "capacity_check": {
+    "status": "approved",
+    "safe_to_proceed": true,
+    "reasons": [],
+    "warnings": [
+      "PHYSICAL_STORAGE_UNKNOWN_VIA_DRIVER: node/relationship counts fit quota, but actual Neo4j AuraDB Free physical disk consumption cannot be verified over Bolt."
+    ],
+    "current_nodes": 32,
+    "current_relationships": 48,
+    "net_new_nodes": 7,
+    "net_new_relationships": 6,
+    "reused_nodes_count": 0,
+    "reused_relationships_count": 0,
+    "projected_nodes": 39,
+    "projected_relationships": 54,
+    "node_budget_limit": 140000,
+    "relationship_budget_limit": 280000,
+    "projected_node_utilization": 0.000195,
+    "projected_relationship_utilization": 0.000135,
+    "estimated_batch_logical_bytes": 15568,
+    "projected_logical_storage_bytes": 32377,
+    "storage_budget_bytes": 751619276,
+    "physical_storage_status": "unavailable_via_driver"
+  },
+  "writes_executed": false
+}

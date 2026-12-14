@@ -1,0 +1,77 @@
+{
+  "prepared_document_id": "DOC-36e3ccab4c1ef851",
+  "prepared_relative_path": "07_prepared_documents/DOC-a86344108039e891/DOC-a86344108039e891_B001_p016-026.pdf",
+  "prepared_document_hash": "36e3ccab4c1ef8516caf831449ab07a3d47ea0e7c36b7b4b63c18e0329d70122",
+  "original_document_id": "DOC-a86344108039e891",
+  "original_document_hash": "a86344108039e89133cd3c76ed5647e00b11976dce879a6a71846ca89caf737a",
+  "original_publisher": "Kerala State Disaster Management Authority (KSDMA)",
+  "original_source_url": "https://ndma.gov.in/sites/default/files/PDF/SDMP/Kerala%20State%20Disaster%20Management%20Plan%202016.pdf",
+  "original_pdf_pages": "16,17,18,19,20,21,22,23,24,25,26",
+  "printed_page_labels": "",
+  "prepared_page_indices": "1,2,3,4,5,6,7,8,9,10,11",
+  "section_ids": "range_1_p16-26",
+  "table_or_figure_ids": "",
+  "processing_method": "pymupdf_split:explicit_page_ranges",
+  "evidence_nature": "verbatim_original_text",
+  "is_verbatim_original_quotation": true,
+  "transformation_history": "registered(DOC-a86344108039e891) -> audited -> split_batch(B001)",
+  "validation_status": "requires_review",
+  "reviewer_ref": "",
+  "page_mappings": [
+    {
+      "prepared_page_1based": 1,
+      "original_page_1based": 16,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 2,
+      "original_page_1based": 17,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 3,
+      "original_page_1based": 18,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 4,
+      "original_page_1based": 19,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 5,
+      "original_page_1based": 20,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 6,
+      "original_page_1based": 21,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 7,
+      "original_page_1based": 22,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 8,
+      "original_page_1based": 23,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 9,
+      "original_page_1based": 24,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 10,
+      "original_page_1based": 25,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 11,
+      "original_page_1based": 26,
+      "printed_page_label": ""
+    }
+  ]
+}

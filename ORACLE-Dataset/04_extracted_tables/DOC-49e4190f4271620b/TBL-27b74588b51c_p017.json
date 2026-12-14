@@ -1,0 +1,85 @@
+{
+  "table_id": "TBL-27b74588b51c",
+  "original_document_id": "DOC-49e4190f4271620b",
+  "original_filename": "kerala_floods_2018_memorandum_1.pdf",
+  "page_number": 17,
+  "extractor_used": "pymupdf_native_find_tables",
+  "approval_status": "requires_human_review",
+  "evidence_nature": "structured_table_derived_evidence",
+  "headers": [
+    "Thrissur",
+    "",
+    "",
+    "0",
+    "",
+    ""
+  ],
+  "rows": [
+    {
+      "Thrissur": "",
+      "col_2": "Palakkad",
+      "col_3": "",
+      "0": "",
+      "col_5": "2.19449",
+      "col_6": ""
+    },
+    {
+      "Thrissur": "Wayanad",
+      "col_2": "",
+      "col_3": "",
+      "0": "0.99845",
+      "col_5": "",
+      "col_6": ""
+    },
+    {
+      "Thrissur": "",
+      "col_2": "Malappuram",
+      "col_3": "",
+      "0": "",
+      "col_5": "7.61388",
+      "col_6": ""
+    },
+    {
+      "Thrissur": "Kozhikode",
+      "col_2": "",
+      "col_3": "",
+      "0": "17.9447",
+      "col_5": "",
+      "col_6": ""
+    },
+    {
+      "Thrissur": "",
+      "col_2": "Kannur",
+      "col_3": "",
+      "0": "",
+      "col_5": "0.42",
+      "col_6": ""
+    },
+    {
+      "Thrissur": "Kasargod",
+      "col_2": "",
+      "col_3": "",
+      "0": "0",
+      "col_5": "",
+      "col_6": ""
+    },
+    {
+      "Thrissur": "",
+      "col_2": "Total",
+      "col_3": "",
+      "0": "",
+      "col_5": "231.9645",
+      "col_6": ""
+    }
+  ],
+  "qualifiers": {
+    "currency": "not_detected",
+    "units": "not_detected",
+    "financial_year": "not_specified",
+    "allocation_or_expenditure": "unspecified",
+    "estimate_or_approved": "unspecified",
+    "location_hint": "Ernakulam",
+    "footnotes_present": "none_detected"
+  },
+  "limitations": "Automated table extraction requires human verification of financial figures, units, and multi-page continuity."
+}

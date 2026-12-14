@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-12-04T02:16:06+00:00",
+  "failures": [],
+  "capabilities": {
+    "python_version": "3.13.14",
+    "python_executable": "D:\\Project_new\\ORACLE-Dataset\\.venv\\Scripts\\python.exe",
+    "pymupdf_version": "2.2",
+    "pandas_version": "3.1.2",
+    "openpyxl_version": "3.1.5",
+    "pytest_version": "9.2.0",
+    "ocrmypdf_path": null,
+    "ocrmypdf_version": null,
+    "tesseract_path": null,
+    "tesseract_version": null,
+    "tesseract_languages": [],
+    "docling_version": null,
+    "qgis_process_path": null,
+    "geopandas_version": null,
+    "pyogrio_version": null,
+    "rasterio_version": null,
+    "missing_optional_tools": [
+      {
+        "tool": "tesseract",
+        "purpose": "Selective OCR engine for scanned English and Malayalam pages",
+        "install_instruction": "winget install --id UB-Mannheim.TesseractOCR (include eng + mal tessdata traineddata files)"
+      },
+      {
+        "tool": "ocrmypdf",
+        "purpose": "Searchable PDF OCR layer generation with deskew/rotation",
+        "install_instruction": "D:\\Project_new\\ORACLE-Dataset\\.venv\\Scripts\\python.exe -m pip install ocrmypdf (requires Tesseract & Ghostscript)"
+      },
+      {
+        "tool": "docling",
+        "purpose": "Complex multi-page financial/engineering PDF table extraction (optional upgrade over native PyMuPDF tables)",
+        "install_instruction": "D:\\Project_new\\ORACLE-Dataset\\.venv\\Scripts\\python.exe -m pip install docling"
+      },
+      {
+        "tool": "qgis_process",
+        "purpose": "External GIS vector/raster intersection and exposure calculations",
+        "install_instruction": "Install QGIS LTR on Windows or process GIS externally in QGIS Desktop and import GeoJSON/CSV summaries via prepare_spatial_evidence.py"
+      }
+    ]
+  }
+}

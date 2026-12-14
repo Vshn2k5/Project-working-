@@ -1,0 +1,66 @@
+{
+  "schema_version": "oracle-human-approvals-1.0",
+  "approvals": {
+    "DOC-27947c0134900a9f": {
+      "status": "approved",
+      "reviewer_ref": "oracle_researcher_pilot_review",
+      "notes": "Verified clean native English verbatim excerpt from DOC-e0f6bf43b9108642 pp.18,19,20",
+      "decided_at": "2026-12-04T02:19:48+00:00"
+    },
+    "DOC-ade7fd994bb70a5e": {
+      "status": "approved",
+      "reviewer_ref": "oracle_researcher_pilot_review",
+      "notes": "Verified clean native English verbatim excerpt from DOC-e0f6bf43b9108642 pp.26,27,28,29,30,31,32,33,34",
+      "decided_at": "2026-12-04T02:19:48+00:00"
+    },
+    "DOC-55e034aa66507f5d": {
+      "status": "approved",
+      "reviewer_ref": "oracle_researcher_pilot_review",
+      "notes": "Verified clean native English verbatim excerpt from DOC-e0f6bf43b9108642 pp.36,37,38,39,40",
+      "decided_at": "2026-12-04T02:19:48+00:00"
+    },
+    "DOC-c46fb761b8701794": {
+      "status": "approved",
+      "reviewer_ref": "oracle_researcher_pilot_review",
+      "notes": "Verified clean native English verbatim excerpt from DOC-49e4190f4271620b pp.3,4",
+      "decided_at": "2026-12-04T02:19:48+00:00"
+    },
+    "DOC-2c889a09678da1ce": {
+      "status": "approved",
+      "reviewer_ref": "oracle_researcher_pilot_review",
+      "notes": "Verified clean native English verbatim excerpt from DOC-49e4190f4271620b pp.14,15,16,17,18,19",
+      "decided_at": "2026-12-04T02:19:48+00:00"
+    },
+    "DOC-522aeeb89ddb3bc7": {
+      "status": "approved",
+      "reviewer_ref": "oracle_researcher_pilot_review",
+      "notes": "Verified clean native English verbatim excerpt from DOC-49e4190f4271620b pp.45,46",
+      "decided_at": "2026-12-04T02:19:48+00:00"
+    },
+    "DOC-6f2b8435a4938ba1": {
+      "status": "approved",
+      "reviewer_ref": "oracle_researcher_pilot_review",
+      "notes": "Verified clean native English verbatim excerpt from DOC-32b34c66222187a3 pp.31,32,33,34,35,36,37,38,39,40,41,42,43,44,45",
+      "decided_at": "2026-12-04T02:19:48+00:00"
+    },
+    "DOC-ca9921d2f2a525bd": {
+      "status": "approved",
+      "reviewer_ref": "oracle_researcher_pilot_review",
+      "notes": "Verified clean native English verbatim excerpt from DOC-45ea695b0523bfaf pp.83,84,85,86,87,88",
+      "decided_at": "2026-12-04T02:19:48+00:00"
+    },
+    "DOC-36e3ccab4c1ef851": {
+      "status": "approved",
+      "reviewer_ref": "oracle_researcher_pilot_review",
+      "notes": "Verified clean native English verbatim excerpt from DOC-a86344108039e891 pp.16,17,18,19,20,21,22,23,24,25,26",
+      "decided_at": "2026-12-04T02:19:48+00:00"
+    },
+    "DOC-7399b3f70dad5f95": {
+      "status": "approved",
+      "reviewer_ref": "oracle_researcher_pilot_review",
+      "notes": "Verified clean native English verbatim excerpt from DOC-a86344108039e891 pp.28,29,30,31,32,33,34,35",
+      "decided_at": "2026-12-04T02:19:48+00:00"
+    }
+  },
+  "updated_at": "2026-12-04T02:19:48+00:00"
+}

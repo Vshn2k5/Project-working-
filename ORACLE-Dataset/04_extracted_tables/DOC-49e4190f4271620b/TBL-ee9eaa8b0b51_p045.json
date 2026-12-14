@@ -1,0 +1,171 @@
+{
+  "table_id": "TBL-ee9eaa8b0b51",
+  "original_document_id": "DOC-49e4190f4271620b",
+  "original_filename": "kerala_floods_2018_memorandum_1.pdf",
+  "page_number": 45,
+  "extractor_used": "pymupdf_native_find_tables",
+  "approval_status": "requires_human_review",
+  "evidence_nature": "structured_table_derived_evidence",
+  "headers": [
+    "Code No.",
+    "Item",
+    "Loss as per SDRF norms (lakhs)"
+  ],
+  "rows": [
+    {
+      "Code No.": "1",
+      "Item": "2",
+      "Loss as per SDRF norms (lakhs)": "3"
+    },
+    {
+      "Code No.": "1",
+      "Item": "Gratuitous Relief",
+      "Loss as per SDRF norms (lakhs)": ""
+    },
+    {
+      "Code No.": "a",
+      "Item": "Ex-gratia payment to families of deceased persons (138 individuals)",
+      "Loss as per SDRF norms (lakhs)": "552"
+    },
+    {
+      "Code No.": "d",
+      "Item": "Clothing and Utensils",
+      "Loss as per SDRF norms (lakhs)": "5764.98"
+    },
+    {
+      "Code No.": "2",
+      "Item": "Search and Rescue",
+      "Loss as per SDRF norms (lakhs)": "231.96"
+    },
+    {
+      "Code No.": "3",
+      "Item": "Relief Measures",
+      "Loss as per SDRF norms (lakhs)": ""
+    },
+    {
+      "Code No.": "a",
+      "Item": "Provision for temporary accommodation, food, clothing, medical care etc. for people affected/evacuated and sheltered in relief camps",
+      "Loss as per SDRF norms (lakhs)": "612.49"
+    },
+    {
+      "Code No.": "c",
+      "Item": "Provision of emergency supply of drinking water in rural areas and urban areas",
+      "Loss as per SDRF norms (lakhs)": "2.58"
+    },
+    {
+      "Code No.": "4",
+      "Item": "Clearance of affected areas",
+      "Loss as per SDRF norms (lakhs)": ""
+    },
+    {
+      "Code No.": "a",
+      "Item": "Clearance of debris in public area",
+      "Loss as per SDRF norms (lakhs)": "1068.79"
+    },
+    {
+      "Code No.": "b",
+      "Item": "Draining of flood waters in affected areas",
+      "Loss as per SDRF norms (lakhs)": "1000"
+    },
+    {
+      "Code No.": "5",
+      "Item": "Agriculture",
+      "Loss as per SDRF norms (lakhs)": ""
+    },
+    {
+      "Code No.": "i",
+      "Item": "Assistance to small and marginal farmers",
+      "Loss as per SDRF norms (lakhs)": ""
+    },
+    {
+      "Code No.": "A",
+      "Item": "Assistance for land and other loss",
+      "Loss as per SDRF norms (lakhs)": ""
+    },
+    {
+      "Code No.": "a",
+      "Item": "Removal of debris on agricultural land",
+      "Loss as per SDRF norms (lakhs)": "2670.625"
+    },
+    {
+      "Code No.": "b",
+      "Item": "De-silting/restoration/repair of fish farms",
+      "Loss as per SDRF norms (lakhs)": "247.886"
+    },
+    {
+      "Code No.": "B",
+      "Item": "Input subsidy (where crop loss is >50%)",
+      "Loss as per SDRF norms (lakhs)": ""
+    },
+    {
+      "Code No.": "a",
+      "Item": "For agricultural crops – rain-fed, irrigated and perennial (only small and marginal farmers; no claims for other than SMF received and hence not included herein)",
+      "Loss as per SDRF norms (lakhs)": "3726.118"
+    },
+    {
+      "Code No.": "6",
+      "Item": "Animal husbandry & dairy",
+      "Loss as per SDRF norms (lakhs)": ""
+    },
+    {
+      "Code No.": "i",
+      "Item": "Replacement of milch animals & poultry",
+      "Loss as per SDRF norms (lakhs)": "249.712"
+    },
+    {
+      "Code No.": "ii",
+      "Item": "Provision of fodder/feed concentrate in cattle camps including transportation",
+      "Loss as per SDRF norms (lakhs)": "82.14"
+    },
+    {
+      "Code No.": "iii",
+      "Item": "Additional cost of medicines and vaccines",
+      "Loss as per SDRF norms (lakhs)": "5.84"
+    },
+    {
+      "Code No.": "7",
+      "Item": "Fishery",
+      "Loss as per SDRF norms (lakhs)": ""
+    },
+    {
+      "Code No.": "i",
+      "Item": "Assistance to Fishermen for repair/replacement of boats, net – damaged or lost",
+      "Loss as per SDRF norms (lakhs)": "30.367"
+    },
+    {
+      "Code No.": "9",
+      "Item": "Housing",
+      "Loss as per SDRF norms (lakhs)": ""
+    },
+    {
+      "Code No.": "a",
+      "Item": "Fully damaged/Destroyed houses",
+      "Loss as per SDRF norms (lakhs)": ""
+    },
+    {
+      "Code No.": "I",
+      "Item": "Pucca Houses",
+      "Loss as per SDRF norms (lakhs)": "447.341"
+    },
+    {
+      "Code No.": "b",
+      "Item": "Severely Damaged Houses",
+      "Loss as per SDRF norms (lakhs)": ""
+    },
+    {
+      "Code No.": "i",
+      "Item": "Pucca Houses",
+      "Loss as per SDRF norms (lakhs)": "5942.2985"
+    }
+  ],
+  "qualifiers": {
+    "currency": "not_detected",
+    "units": "not_detected",
+    "financial_year": "not_specified",
+    "allocation_or_expenditure": "unspecified",
+    "estimate_or_approved": "unspecified",
+    "location_hint": "unspecified",
+    "footnotes_present": "none_detected"
+  },
+  "limitations": "Automated table extraction requires human verification of financial figures, units, and multi-page continuity."
+}

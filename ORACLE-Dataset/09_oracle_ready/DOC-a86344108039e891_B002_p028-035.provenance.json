@@ -1,0 +1,62 @@
+{
+  "prepared_document_id": "DOC-7399b3f70dad5f95",
+  "prepared_relative_path": "07_prepared_documents/DOC-a86344108039e891/DOC-a86344108039e891_B002_p028-035.pdf",
+  "prepared_document_hash": "7399b3f70dad5f95770ad5324743c66f8e4d84925d24f3cee48b83e0a47ba9b2",
+  "original_document_id": "DOC-a86344108039e891",
+  "original_document_hash": "a86344108039e89133cd3c76ed5647e00b11976dce879a6a71846ca89caf737a",
+  "original_publisher": "Kerala State Disaster Management Authority (KSDMA)",
+  "original_source_url": "https://ndma.gov.in/sites/default/files/PDF/SDMP/Kerala%20State%20Disaster%20Management%20Plan%202016.pdf",
+  "original_pdf_pages": "28,29,30,31,32,33,34,35",
+  "printed_page_labels": "",
+  "prepared_page_indices": "1,2,3,4,5,6,7,8",
+  "section_ids": "range_2_p28-35",
+  "table_or_figure_ids": "",
+  "processing_method": "pymupdf_split:explicit_page_ranges",
+  "evidence_nature": "verbatim_original_text",
+  "is_verbatim_original_quotation": true,
+  "transformation_history": "registered(DOC-a86344108039e891) -> audited -> split_batch(B002)",
+  "validation_status": "requires_review",
+  "reviewer_ref": "",
+  "page_mappings": [
+    {
+      "prepared_page_1based": 1,
+      "original_page_1based": 28,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 2,
+      "original_page_1based": 29,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 3,
+      "original_page_1based": 30,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 4,
+      "original_page_1based": 31,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 5,
+      "original_page_1based": 32,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 6,
+      "original_page_1based": 33,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 7,
+      "original_page_1based": 34,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 8,
+      "original_page_1based": 35,
+      "printed_page_label": ""
+    }
+  ]
+}

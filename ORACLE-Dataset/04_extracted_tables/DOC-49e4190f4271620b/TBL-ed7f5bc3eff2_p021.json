@@ -1,0 +1,197 @@
+{
+  "table_id": "TBL-ed7f5bc3eff2",
+  "original_document_id": "DOC-49e4190f4271620b",
+  "original_filename": "kerala_floods_2018_memorandum_1.pdf",
+  "page_number": 21,
+  "extractor_used": "pymupdf_native_find_tables",
+  "approval_status": "requires_human_review",
+  "evidence_nature": "structured_table_derived_evidence",
+  "headers": [
+    "",
+    "District",
+    "",
+    "",
+    "No. of Bridges affected",
+    "",
+    "",
+    "Cost (in lakhs)",
+    ""
+  ],
+  "rows": [
+    {
+      "col_1": "",
+      "District": "Trivandrum",
+      "col_3": "",
+      "col_4": "",
+      "No. of Bridges affected": "0",
+      "col_6": "",
+      "col_7": "",
+      "Cost (in lakhs)": "0",
+      "col_9": ""
+    },
+    {
+      "col_1": "",
+      "District": "Kollam",
+      "col_3": "",
+      "col_4": "0",
+      "No. of Bridges affected": "",
+      "col_6": "",
+      "col_7": "",
+      "Cost (in lakhs)": "0",
+      "col_9": ""
+    },
+    {
+      "col_1": "",
+      "District": "Pathanamthitta",
+      "col_3": "",
+      "col_4": "",
+      "No. of Bridges affected": "23",
+      "col_6": "",
+      "col_7": "",
+      "Cost (in lakhs)": "34.5",
+      "col_9": ""
+    },
+    {
+      "col_1": "",
+      "District": "Idukki",
+      "col_3": "",
+      "col_4": "0",
+      "No. of Bridges affected": "",
+      "col_6": "",
+      "col_7": "",
+      "Cost (in lakhs)": "0",
+      "col_9": ""
+    },
+    {
+      "col_1": "",
+      "District": "Kottayam",
+      "col_3": "",
+      "col_4": "12",
+      "No. of Bridges affected": "",
+      "col_6": "",
+      "col_7": "",
+      "Cost (in lakhs)": "18",
+      "col_9": ""
+    },
+    {
+      "col_1": "",
+      "District": "Alappuzha",
+      "col_3": "",
+      "col_4": "",
+      "No. of Bridges affected": "27",
+      "col_6": "",
+      "col_7": "",
+      "Cost (in lakhs)": "40.5",
+      "col_9": ""
+    },
+    {
+      "col_1": "",
+      "District": "Ernakulam",
+      "col_3": "",
+      "col_4": "",
+      "No. of Bridges affected": "0",
+      "col_6": "",
+      "col_7": "",
+      "Cost (in lakhs)": "0",
+      "col_9": ""
+    },
+    {
+      "col_1": "",
+      "District": "ThIrssur",
+      "col_3": "",
+      "col_4": "2",
+      "No. of Bridges affected": "",
+      "col_6": "",
+      "col_7": "",
+      "Cost (in lakhs)": "3",
+      "col_9": ""
+    },
+    {
+      "col_1": "",
+      "District": "Palakkad",
+      "col_3": "",
+      "col_4": "",
+      "No. of Bridges affected": "1",
+      "col_6": "",
+      "col_7": "",
+      "Cost (in lakhs)": "1.5",
+      "col_9": ""
+    },
+    {
+      "col_1": "",
+      "District": "Malapuram",
+      "col_3": "",
+      "col_4": "3",
+      "No. of Bridges affected": "",
+      "col_6": "",
+      "col_7": "",
+      "Cost (in lakhs)": "4.5",
+      "col_9": ""
+    },
+    {
+      "col_1": "",
+      "District": "Kozhikode",
+      "col_3": "",
+      "col_4": "",
+      "No. of Bridges affected": "0",
+      "col_6": "",
+      "col_7": "",
+      "Cost (in lakhs)": "0",
+      "col_9": ""
+    },
+    {
+      "col_1": "",
+      "District": "Wayanad",
+      "col_3": "",
+      "col_4": "0",
+      "No. of Bridges affected": "",
+      "col_6": "",
+      "col_7": "",
+      "Cost (in lakhs)": "0",
+      "col_9": ""
+    },
+    {
+      "col_1": "",
+      "District": "Kannur",
+      "col_3": "",
+      "col_4": "",
+      "No. of Bridges affected": "0",
+      "col_6": "",
+      "col_7": "",
+      "Cost (in lakhs)": "0",
+      "col_9": ""
+    },
+    {
+      "col_1": "",
+      "District": "Kasargod",
+      "col_3": "",
+      "col_4": "0",
+      "No. of Bridges affected": "",
+      "col_6": "",
+      "col_7": "",
+      "Cost (in lakhs)": "0",
+      "col_9": ""
+    },
+    {
+      "col_1": "",
+      "District": "Total",
+      "col_3": "",
+      "col_4": "",
+      "No. of Bridges affected": "68",
+      "col_6": "",
+      "col_7": "",
+      "Cost (in lakhs)": "102",
+      "col_9": ""
+    }
+  ],
+  "qualifiers": {
+    "currency": "not_detected",
+    "units": "not_detected",
+    "financial_year": "not_specified",
+    "allocation_or_expenditure": "unspecified",
+    "estimate_or_approved": "unspecified",
+    "location_hint": "Ernakulam",
+    "footnotes_present": "none_detected"
+  },
+  "limitations": "Automated table extraction requires human verification of financial figures, units, and multi-page continuity."
+}

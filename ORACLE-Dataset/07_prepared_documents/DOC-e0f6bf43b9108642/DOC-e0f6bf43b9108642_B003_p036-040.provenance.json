@@ -1,0 +1,47 @@
+{
+  "prepared_document_id": "DOC-55e034aa66507f5d",
+  "prepared_relative_path": "07_prepared_documents/DOC-e0f6bf43b9108642/DOC-e0f6bf43b9108642_B003_p036-040.pdf",
+  "prepared_document_hash": "55e034aa66507f5d1ccaad2641145ad8bd6f46464177a10b02c25cff9f4f890a",
+  "original_document_id": "DOC-e0f6bf43b9108642",
+  "original_document_hash": "e0f6bf43b9108642f5f1ba92c6593b34eb4144b76d80e5f6427487ee022ecf1b",
+  "original_publisher": "Ernakulam District Disaster Management Authority (DDMA)",
+  "original_source_url": "https://ndma.gov.in/sites/default/files/PDF/DDMP/Kerala/Ernakulam.pdf",
+  "original_pdf_pages": "36,37,38,39,40",
+  "printed_page_labels": "",
+  "prepared_page_indices": "1,2,3,4,5",
+  "section_ids": "range_3_p36-40",
+  "table_or_figure_ids": "",
+  "processing_method": "pymupdf_split:explicit_page_ranges",
+  "evidence_nature": "verbatim_original_text",
+  "is_verbatim_original_quotation": true,
+  "transformation_history": "registered(DOC-e0f6bf43b9108642) -> audited -> split_batch(B003)",
+  "validation_status": "requires_review",
+  "reviewer_ref": "",
+  "page_mappings": [
+    {
+      "prepared_page_1based": 1,
+      "original_page_1based": 36,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 2,
+      "original_page_1based": 37,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 3,
+      "original_page_1based": 38,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 4,
+      "original_page_1based": 39,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 5,
+      "original_page_1based": 40,
+      "printed_page_label": ""
+    }
+  ]
+}

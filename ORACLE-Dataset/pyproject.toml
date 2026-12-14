@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oracle-dataset"
+version = "0.1.0"
+description = "External foundational corpus preparation, auditing, provenance, and batch ingestion staging workspace for Project Oracle."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pymupdf>=1.25.0",
+    "pandas>=2.2.0",
+    "openpyxl>=3.1.5",
+]
+
+[project.optional-dependencies]
+oracle = [
+    "project-oracle",
+    "neo4j>=5.0.0",
+    "pydantic>=2.10.0",
+]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+oracle-prepare-dataset = "scripts.prepare_dataset:main"
+oracle-ingest-corpus = "scripts.ingest_approved_corpus:main"
+oracle-run-benchmarks = "scripts.run_benchmarks:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["scripts*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.pyrefly]
+project-includes = ["scripts", "tests"]
+project-excludes = ["**/.venv/**", "**/11_benchmarks/**", "**/__pycache__/**"]
+python-interpreter-path = "../Project/.venv/Scripts/python.exe"
+search-path = ["."]

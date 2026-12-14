@@ -1,0 +1,165 @@
+{
+  "table_id": "TBL-37ae54d97ec2",
+  "original_document_id": "DOC-49e4190f4271620b",
+  "original_filename": "kerala_floods_2018_memorandum_1.pdf",
+  "page_number": 20,
+  "extractor_used": "pymupdf_native_find_tables",
+  "approval_status": "requires_human_review",
+  "evidence_nature": "structured_table_derived_evidence",
+  "headers": [
+    "",
+    "District",
+    "",
+    "",
+    "Length (Km)",
+    "Cost (in lakhs)",
+    ""
+  ],
+  "rows": [
+    {
+      "col_1": "",
+      "District": "Thiruvananthapuram",
+      "col_3": "",
+      "col_4": "",
+      "Length (Km)": "202",
+      "Cost (in lakhs)": "202",
+      "col_7": ""
+    },
+    {
+      "col_1": "",
+      "District": "Kollam",
+      "col_3": "",
+      "col_4": "354.57",
+      "Length (Km)": "",
+      "Cost (in lakhs)": "354.57",
+      "col_7": ""
+    },
+    {
+      "col_1": "",
+      "District": "Pathanamthitta",
+      "col_3": "",
+      "col_4": "",
+      "Length (Km)": "844.65",
+      "Cost (in lakhs)": "844.65",
+      "col_7": ""
+    },
+    {
+      "col_1": "",
+      "District": "Alappuzha",
+      "col_3": "",
+      "col_4": "380.63",
+      "Length (Km)": "",
+      "Cost (in lakhs)": "380.63",
+      "col_7": ""
+    },
+    {
+      "col_1": "",
+      "District": "Idukki",
+      "col_3": "",
+      "col_4": "933.57",
+      "Length (Km)": "",
+      "Cost (in lakhs)": "933.57",
+      "col_7": ""
+    },
+    {
+      "col_1": "",
+      "District": "Ernakulam",
+      "col_3": "",
+      "col_4": "",
+      "Length (Km)": "527.56",
+      "Cost (in lakhs)": "527.56",
+      "col_7": ""
+    },
+    {
+      "col_1": "",
+      "District": "Idukki",
+      "col_3": "",
+      "col_4": "",
+      "Length (Km)": "933.57",
+      "Cost (in lakhs)": "933.57",
+      "col_7": ""
+    },
+    {
+      "col_1": "",
+      "District": "Thrissur",
+      "col_3": "",
+      "col_4": "557.87",
+      "Length (Km)": "",
+      "Cost (in lakhs)": "557.87",
+      "col_7": ""
+    },
+    {
+      "col_1": "",
+      "District": "Palakkad",
+      "col_3": "",
+      "col_4": "",
+      "Length (Km)": "1163.42",
+      "Cost (in lakhs)": "1163.42",
+      "col_7": ""
+    },
+    {
+      "col_1": "",
+      "District": "Malappuram",
+      "col_3": "",
+      "col_4": "760",
+      "Length (Km)": "",
+      "Cost (in lakhs)": "760",
+      "col_7": ""
+    },
+    {
+      "col_1": "",
+      "District": "Kozhikode",
+      "col_3": "",
+      "col_4": "",
+      "Length (Km)": "666.3",
+      "Cost (in lakhs)": "666.3",
+      "col_7": ""
+    },
+    {
+      "col_1": "",
+      "District": "Wayanad",
+      "col_3": "",
+      "col_4": "436.44",
+      "Length (Km)": "",
+      "Cost (in lakhs)": "436.44",
+      "col_7": ""
+    },
+    {
+      "col_1": "",
+      "District": "Kannur",
+      "col_3": "",
+      "col_4": "",
+      "Length (Km)": "581.95",
+      "Cost (in lakhs)": "581.95",
+      "col_7": ""
+    },
+    {
+      "col_1": "",
+      "District": "Kasargode",
+      "col_3": "",
+      "col_4": "46.7",
+      "Length (Km)": "",
+      "Cost (in lakhs)": "46.7",
+      "col_7": ""
+    },
+    {
+      "col_1": "",
+      "District": "Total",
+      "col_3": "",
+      "col_4": "",
+      "Length (Km)": "8389.23",
+      "Cost (in lakhs)": "8389.23",
+      "col_7": ""
+    }
+  ],
+  "qualifiers": {
+    "currency": "not_detected",
+    "units": "Km",
+    "financial_year": "not_specified",
+    "allocation_or_expenditure": "unspecified",
+    "estimate_or_approved": "unspecified",
+    "location_hint": "Ernakulam",
+    "footnotes_present": "none_detected"
+  },
+  "limitations": "Automated table extraction requires human verification of financial figures, units, and multi-page continuity."
+}

@@ -1,0 +1,181 @@
+{
+  "table_id": "TBL-6f071dff6524",
+  "original_document_id": "DOC-49e4190f4271620b",
+  "original_filename": "kerala_floods_2018_memorandum_1.pdf",
+  "page_number": 46,
+  "extractor_used": "pymupdf_native_find_tables",
+  "approval_status": "requires_human_review",
+  "evidence_nature": "structured_table_derived_evidence",
+  "headers": [
+    "e",
+    "Cattle shed adjoining house",
+    "32.375"
+  ],
+  "rows": [
+    {
+      "e": "10",
+      "Cattle shed adjoining house": "Infrastructure - Repair/restoration (of immediate nature) of damaged infrastructure",
+      "32.375": ""
+    },
+    {
+      "e": "I)",
+      "Cattle shed adjoining house": "PWD - Roads",
+      "32.375": "8389.23"
+    },
+    {
+      "e": "II)",
+      "Cattle shed adjoining house": "PWD – Bridges",
+      "32.375": "102"
+    },
+    {
+      "e": "III)",
+      "Cattle shed adjoining house": "Water Resources (Irrigation & Water Authority)",
+      "32.375": "5189.32"
+    },
+    {
+      "e": "IV)",
+      "Cattle shed adjoining house": "Power",
+      "32.375": "2833.64"
+    },
+    {
+      "e": "V)",
+      "Cattle shed adjoining house": "Block Panchayaths",
+      "32.375": ""
+    },
+    {
+      "e": "i)",
+      "Cattle shed adjoining house": "Schools",
+      "32.375": "560"
+    },
+    {
+      "e": "ii)",
+      "Cattle shed adjoining house": "Anganawadis",
+      "32.375": "1674"
+    },
+    {
+      "e": "iii)",
+      "Cattle shed adjoining house": "Community Health Centres",
+      "32.375": "184"
+    },
+    {
+      "e": "iv)",
+      "Cattle shed adjoining house": "Own buildings",
+      "32.375": "319.5"
+    },
+    {
+      "e": "v)",
+      "Cattle shed adjoining house": "Roads",
+      "32.375": "2895.196"
+    },
+    {
+      "e": "VI)",
+      "Cattle shed adjoining house": "Grama Panchayaths",
+      "32.375": ""
+    },
+    {
+      "e": "i)",
+      "Cattle shed adjoining house": "Schools",
+      "32.375": "490"
+    },
+    {
+      "e": "ii)",
+      "Cattle shed adjoining house": "Anganawadis",
+      "32.375": "1168"
+    },
+    {
+      "e": "iii)",
+      "Cattle shed adjoining house": "Public Health Centres",
+      "32.375": "216"
+    },
+    {
+      "e": "iv)",
+      "Cattle shed adjoining house": "Own buildings",
+      "32.375": "238"
+    },
+    {
+      "e": "v)",
+      "Cattle shed adjoining house": "Roads",
+      "32.375": "21688.56"
+    },
+    {
+      "e": "VI)",
+      "Cattle shed adjoining house": "Municipality",
+      "32.375": ""
+    },
+    {
+      "e": "i)",
+      "Cattle shed adjoining house": "Schools",
+      "32.375": "50"
+    },
+    {
+      "e": "ii)",
+      "Cattle shed adjoining house": "Anganawadis",
+      "32.375": "156"
+    },
+    {
+      "e": "iii)",
+      "Cattle shed adjoining house": "Public Health Centres",
+      "32.375": "12"
+    },
+    {
+      "e": "iv)",
+      "Cattle shed adjoining house": "Own buildings",
+      "32.375": "78"
+    },
+    {
+      "e": "v)",
+      "Cattle shed adjoining house": "Roads",
+      "32.375": "7248.94"
+    },
+    {
+      "e": "VII)",
+      "Cattle shed adjoining house": "Corporation",
+      "32.375": ""
+    },
+    {
+      "e": "i)",
+      "Cattle shed adjoining house": "Schools",
+      "32.375": "12"
+    },
+    {
+      "e": "ii)",
+      "Cattle shed adjoining house": "Anganawadis",
+      "32.375": "18"
+    },
+    {
+      "e": "iii)",
+      "Cattle shed adjoining house": "Public Health Centres",
+      "32.375": "6"
+    },
+    {
+      "e": "iv)",
+      "Cattle shed adjoining house": "Own buildings",
+      "32.375": "28"
+    },
+    {
+      "e": "v)",
+      "Cattle shed adjoining house": "Roads",
+      "32.375": "5818.93"
+    },
+    {
+      "e": "Grand Total",
+      "Cattle shed adjoining house": "",
+      "32.375": "82042.82"
+    },
+    {
+      "e": "Estimated loss as per norms: Eight hundred and twenty crore forty two lakh eighty two thousand only",
+      "Cattle shed adjoining house": "",
+      "32.375": ""
+    }
+  ],
+  "qualifiers": {
+    "currency": "not_detected",
+    "units": "not_detected",
+    "financial_year": "not_specified",
+    "allocation_or_expenditure": "unspecified",
+    "estimate_or_approved": "unspecified",
+    "location_hint": "unspecified",
+    "footnotes_present": "none_detected"
+  },
+  "limitations": "Automated table extraction requires human verification of financial figures, units, and multi-page continuity."
+}

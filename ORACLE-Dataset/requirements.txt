@@ -1,0 +1,5 @@
+﻿# Lightweight dataset preparation environment for Project Oracle (isolated from main Oracle .venv)
+pymupdf>=1.25.0
+pandas>=2.2.0
+openpyxl>=3.1.5
+pytest>=8.0.0

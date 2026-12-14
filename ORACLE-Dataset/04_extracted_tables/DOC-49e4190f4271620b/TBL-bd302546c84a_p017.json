@@ -1,0 +1,197 @@
+{
+  "table_id": "TBL-bd302546c84a",
+  "original_document_id": "DOC-49e4190f4271620b",
+  "original_filename": "kerala_floods_2018_memorandum_1.pdf",
+  "page_number": 17,
+  "extractor_used": "pymupdf_native_find_tables",
+  "approval_status": "requires_human_review",
+  "evidence_nature": "structured_table_derived_evidence",
+  "headers": [
+    "District",
+    "",
+    "",
+    "Total Number families",
+    "",
+    "",
+    "Total Cost Incurred (@ ₹3800/family) in Lakhs",
+    "",
+    ""
+  ],
+  "rows": [
+    {
+      "District": "",
+      "col_2": "Thiruvananthapuram",
+      "col_3": "",
+      "Total Number families": "",
+      "col_5": "156",
+      "col_6": "",
+      "Total Cost Incurred (@ ₹3800/family) in Lakhs": "",
+      "col_8": "5.9",
+      "col_9": ""
+    },
+    {
+      "District": "Kollam",
+      "col_2": "",
+      "col_3": "",
+      "Total Number families": "151",
+      "col_5": "",
+      "col_6": "",
+      "Total Cost Incurred (@ ₹3800/family) in Lakhs": "5.7",
+      "col_8": "",
+      "col_9": ""
+    },
+    {
+      "District": "",
+      "col_2": "Alappuzha",
+      "col_3": "",
+      "Total Number families": "",
+      "col_5": "124629",
+      "col_6": "",
+      "Total Cost Incurred (@ ₹3800/family) in Lakhs": "",
+      "col_8": "4735.902",
+      "col_9": ""
+    },
+    {
+      "District": "Kottayam",
+      "col_2": "",
+      "col_3": "",
+      "Total Number families": "15288",
+      "col_5": "",
+      "col_6": "",
+      "Total Cost Incurred (@ ₹3800/family) in Lakhs": "580.944",
+      "col_8": "",
+      "col_9": ""
+    },
+    {
+      "District": "",
+      "col_2": "Pathanamthitta",
+      "col_3": "",
+      "Total Number families": "",
+      "col_5": "3651",
+      "col_6": "",
+      "Total Cost Incurred (@ ₹3800/family) in Lakhs": "",
+      "col_8": "138.73",
+      "col_9": ""
+    },
+    {
+      "District": "Idukki",
+      "col_2": "",
+      "col_3": "",
+      "Total Number families": "69",
+      "col_5": "",
+      "col_6": "",
+      "Total Cost Incurred (@ ₹3800/family) in Lakhs": "2.622",
+      "col_8": "",
+      "col_9": ""
+    },
+    {
+      "District": "",
+      "col_2": "Ernakulam",
+      "col_3": "",
+      "Total Number families": "",
+      "col_5": "1889",
+      "col_6": "",
+      "Total Cost Incurred (@ ₹3800/family) in Lakhs": "",
+      "col_8": "71.782",
+      "col_9": ""
+    },
+    {
+      "District": "Thrissur",
+      "col_2": "",
+      "col_3": "",
+      "Total Number families": "2733",
+      "col_5": "",
+      "col_6": "",
+      "Total Cost Incurred (@ ₹3800/family) in Lakhs": "103.854",
+      "col_8": "",
+      "col_9": ""
+    },
+    {
+      "District": "",
+      "col_2": "Palakkad",
+      "col_3": "",
+      "Total Number families": "",
+      "col_5": "62",
+      "col_6": "",
+      "Total Cost Incurred (@ ₹3800/family) in Lakhs": "",
+      "col_8": "2.356",
+      "col_9": ""
+    },
+    {
+      "District": "Wayanad",
+      "col_2": "",
+      "col_3": "",
+      "Total Number families": "1445",
+      "col_5": "",
+      "col_6": "",
+      "Total Cost Incurred (@ ₹3800/family) in Lakhs": "54.91",
+      "col_8": "",
+      "col_9": ""
+    },
+    {
+      "District": "",
+      "col_2": "Malappuram",
+      "col_3": "",
+      "Total Number families": "",
+      "col_5": "71",
+      "col_6": "",
+      "Total Cost Incurred (@ ₹3800/family) in Lakhs": "",
+      "col_8": "2.698",
+      "col_9": ""
+    },
+    {
+      "District": "Kozhikode",
+      "col_2": "",
+      "col_3": "",
+      "Total Number families": "1520",
+      "col_5": "",
+      "col_6": "",
+      "Total Cost Incurred (@ ₹3800/family) in Lakhs": "57.76",
+      "col_8": "",
+      "col_9": ""
+    },
+    {
+      "District": "",
+      "col_2": "Kannur",
+      "col_3": "",
+      "Total Number families": "",
+      "col_5": "26",
+      "col_6": "",
+      "Total Cost Incurred (@ ₹3800/family) in Lakhs": "",
+      "col_8": "0.988",
+      "col_9": ""
+    },
+    {
+      "District": "Kasargod",
+      "col_2": "",
+      "col_3": "",
+      "Total Number families": "20",
+      "col_5": "",
+      "col_6": "",
+      "Total Cost Incurred (@ ₹3800/family) in Lakhs": "0.76",
+      "col_8": "",
+      "col_9": ""
+    },
+    {
+      "District": "",
+      "col_2": "Total",
+      "col_3": "",
+      "Total Number families": "",
+      "col_5": "151710",
+      "col_6": "",
+      "Total Cost Incurred (@ ₹3800/family) in Lakhs": "",
+      "col_8": "5764.98",
+      "col_9": ""
+    }
+  ],
+  "qualifiers": {
+    "currency": "not_detected",
+    "units": "not_detected",
+    "financial_year": "not_specified",
+    "allocation_or_expenditure": "unspecified",
+    "estimate_or_approved": "unspecified",
+    "location_hint": "Ernakulam",
+    "footnotes_present": "none_detected"
+  },
+  "limitations": "Automated table extraction requires human verification of financial figures, units, and multi-page continuity."
+}

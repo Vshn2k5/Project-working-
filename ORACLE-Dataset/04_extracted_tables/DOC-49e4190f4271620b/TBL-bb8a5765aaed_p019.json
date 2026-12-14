@@ -1,0 +1,77 @@
+{
+  "table_id": "TBL-bb8a5765aaed",
+  "original_document_id": "DOC-49e4190f4271620b",
+  "original_filename": "kerala_floods_2018_memorandum_1.pdf",
+  "page_number": 19,
+  "extractor_used": "pymupdf_native_find_tables",
+  "approval_status": "requires_human_review",
+  "evidence_nature": "structured_table_derived_evidence",
+  "headers": [
+    "Item",
+    "",
+    "",
+    "Loss in lakhs",
+    "",
+    ""
+  ],
+  "rows": [
+    {
+      "Item": "",
+      "col_2": "Animal & poultry fatality",
+      "col_3": "",
+      "Loss in lakhs": "",
+      "col_5": "249.712",
+      "col_6": ""
+    },
+    {
+      "Item": "Totally damaged cattle sheds",
+      "col_2": "",
+      "col_3": "",
+      "Loss in lakhs": "32.375",
+      "col_5": "",
+      "col_6": ""
+    },
+    {
+      "Item": "",
+      "col_2": "Provision for feed and concentrate",
+      "col_3": "",
+      "Loss in lakhs": "",
+      "col_5": "81.70",
+      "col_6": ""
+    },
+    {
+      "Item": "Transportation of fodder",
+      "col_2": "",
+      "col_3": "",
+      "Loss in lakhs": "0.44",
+      "col_5": "",
+      "col_6": ""
+    },
+    {
+      "Item": "",
+      "col_2": "Additional Coast of Medicines and Vaccines",
+      "col_3": "",
+      "Loss in lakhs": "",
+      "col_5": "5.84",
+      "col_6": ""
+    },
+    {
+      "Item": "Total",
+      "col_2": "",
+      "col_3": "",
+      "Loss in lakhs": "370.067",
+      "col_5": "",
+      "col_6": ""
+    }
+  ],
+  "qualifiers": {
+    "currency": "not_detected",
+    "units": "not_detected",
+    "financial_year": "not_specified",
+    "allocation_or_expenditure": "unspecified",
+    "estimate_or_approved": "unspecified",
+    "location_hint": "unspecified",
+    "footnotes_present": "none_detected"
+  },
+  "limitations": "Automated table extraction requires human verification of financial figures, units, and multi-page continuity."
+}

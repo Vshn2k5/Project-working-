@@ -1,0 +1,52 @@
+{
+  "prepared_document_id": "DOC-2c889a09678da1ce",
+  "prepared_relative_path": "07_prepared_documents/DOC-49e4190f4271620b/DOC-49e4190f4271620b_B002_p014-019.pdf",
+  "prepared_document_hash": "2c889a09678da1cec1525ecfadf7d3492b9b01bcade9028a6cd015abb80a5268",
+  "original_document_id": "DOC-49e4190f4271620b",
+  "original_document_hash": "49e4190f4271620b67612dfdb1314f1ed3cca6e05157d3f65dc2407a1b20b493",
+  "original_publisher": "Revenue & Disaster Management Department, Government of Kerala",
+  "original_source_url": "https://sdma.kerala.gov.in/wp-content/uploads/2019/08/Memorandum1-Floods-2018.pdf",
+  "original_pdf_pages": "14,15,16,17,18,19",
+  "printed_page_labels": "",
+  "prepared_page_indices": "1,2,3,4,5,6",
+  "section_ids": "range_2_p14-19",
+  "table_or_figure_ids": "",
+  "processing_method": "pymupdf_split:explicit_page_ranges",
+  "evidence_nature": "verbatim_original_text",
+  "is_verbatim_original_quotation": true,
+  "transformation_history": "registered(DOC-49e4190f4271620b) -> audited -> split_batch(B002)",
+  "validation_status": "requires_review",
+  "reviewer_ref": "",
+  "page_mappings": [
+    {
+      "prepared_page_1based": 1,
+      "original_page_1based": 14,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 2,
+      "original_page_1based": 15,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 3,
+      "original_page_1based": 16,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 4,
+      "original_page_1based": 17,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 5,
+      "original_page_1based": 18,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 6,
+      "original_page_1based": 19,
+      "printed_page_label": ""
+    }
+  ]
+}

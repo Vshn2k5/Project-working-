@@ -1,0 +1,97 @@
+{
+  "prepared_document_id": "DOC-6f2b8435a4938ba1",
+  "prepared_relative_path": "07_prepared_documents/DOC-32b34c66222187a3/DOC-32b34c66222187a3_B001_p031-045.pdf",
+  "prepared_document_hash": "6f2b8435a4938ba1bf9965216b1f0a17340376048966e1a9eb8a3d1a3ddd1030",
+  "original_document_id": "DOC-32b34c66222187a3",
+  "original_document_hash": "32b34c66222187a3c1080f5d4a7b87a54e0b702efe869eeffa67ef57c97785d5",
+  "original_publisher": "National Disaster Management Authority (NDMA)",
+  "original_source_url": "https://ndma.gov.in/sites/default/files/PDF/ndmp-2019.pdf",
+  "original_pdf_pages": "31,32,33,34,35,36,37,38,39,40,41,42,43,44,45",
+  "printed_page_labels": "",
+  "prepared_page_indices": "1,2,3,4,5,6,7,8,9,10,11,12,13,14,15",
+  "section_ids": "range_1_p31-45",
+  "table_or_figure_ids": "",
+  "processing_method": "pymupdf_split:explicit_page_ranges",
+  "evidence_nature": "verbatim_original_text",
+  "is_verbatim_original_quotation": true,
+  "transformation_history": "registered(DOC-32b34c66222187a3) -> audited -> split_batch(B001)",
+  "validation_status": "requires_review",
+  "reviewer_ref": "",
+  "page_mappings": [
+    {
+      "prepared_page_1based": 1,
+      "original_page_1based": 31,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 2,
+      "original_page_1based": 32,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 3,
+      "original_page_1based": 33,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 4,
+      "original_page_1based": 34,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 5,
+      "original_page_1based": 35,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 6,
+      "original_page_1based": 36,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 7,
+      "original_page_1based": 37,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 8,
+      "original_page_1based": 38,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 9,
+      "original_page_1based": 39,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 10,
+      "original_page_1based": 40,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 11,
+      "original_page_1based": 41,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 12,
+      "original_page_1based": 42,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 13,
+      "original_page_1based": 43,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 14,
+      "original_page_1based": 44,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 15,
+      "original_page_1based": 45,
+      "printed_page_label": ""
+    }
+  ]
+}

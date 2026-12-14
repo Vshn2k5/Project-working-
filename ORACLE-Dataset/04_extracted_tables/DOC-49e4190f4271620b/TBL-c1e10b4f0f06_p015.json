@@ -1,0 +1,165 @@
+{
+  "table_id": "TBL-c1e10b4f0f06",
+  "original_document_id": "DOC-49e4190f4271620b",
+  "original_filename": "kerala_floods_2018_memorandum_1.pdf",
+  "page_number": 15,
+  "extractor_used": "pymupdf_native_find_tables",
+  "approval_status": "requires_human_review",
+  "evidence_nature": "structured_table_derived_evidence",
+  "headers": [
+    "District",
+    "",
+    "",
+    "Area (ha)",
+    "",
+    "Cost (in lakhs)",
+    ""
+  ],
+  "rows": [
+    {
+      "District": "",
+      "col_2": "Thiruvananthapuram",
+      "col_3": "",
+      "Area (ha)": "",
+      "col_5": "20",
+      "Cost (in lakhs)": "1.64",
+      "col_7": ""
+    },
+    {
+      "District": "Kollam",
+      "col_2": "",
+      "col_3": "",
+      "Area (ha)": "15",
+      "col_5": "",
+      "Cost (in lakhs)": "1.23",
+      "col_7": ""
+    },
+    {
+      "District": "",
+      "col_2": "Alappuzha",
+      "col_3": "",
+      "Area (ha)": "",
+      "col_5": "222",
+      "Cost (in lakhs)": "18.204",
+      "col_7": ""
+    },
+    {
+      "District": "Kottayam",
+      "col_2": "",
+      "col_3": "",
+      "Area (ha)": "220",
+      "col_5": "",
+      "Cost (in lakhs)": "18.04",
+      "col_7": ""
+    },
+    {
+      "District": "",
+      "col_2": "Pathanamthitta",
+      "col_3": "",
+      "Area (ha)": "",
+      "col_5": "40",
+      "Cost (in lakhs)": "3.28",
+      "col_7": ""
+    },
+    {
+      "District": "Idukki",
+      "col_2": "",
+      "col_3": "",
+      "Area (ha)": "15",
+      "col_5": "",
+      "Cost (in lakhs)": "1.23",
+      "col_7": ""
+    },
+    {
+      "District": "",
+      "col_2": "Ernakulam",
+      "col_3": "",
+      "Area (ha)": "",
+      "col_5": "200",
+      "Cost (in lakhs)": "16.4",
+      "col_7": ""
+    },
+    {
+      "District": "Thrissur",
+      "col_2": "",
+      "col_3": "",
+      "Area (ha)": "2100",
+      "col_5": "",
+      "Cost (in lakhs)": "172.2",
+      "col_7": ""
+    },
+    {
+      "District": "",
+      "col_2": "Palakkad",
+      "col_3": "",
+      "Area (ha)": "",
+      "col_5": "20",
+      "Cost (in lakhs)": "1.64",
+      "col_7": ""
+    },
+    {
+      "District": "Wayanad",
+      "col_2": "",
+      "col_3": "",
+      "Area (ha)": "20",
+      "col_5": "",
+      "Cost (in lakhs)": "1.64",
+      "col_7": ""
+    },
+    {
+      "District": "",
+      "col_2": "Malappuram",
+      "col_3": "",
+      "Area (ha)": "",
+      "col_5": "101",
+      "Cost (in lakhs)": "8.282",
+      "col_7": ""
+    },
+    {
+      "District": "Kozhikode",
+      "col_2": "",
+      "col_3": "",
+      "Area (ha)": "20",
+      "col_5": "",
+      "Cost (in lakhs)": "1.64",
+      "col_7": ""
+    },
+    {
+      "District": "",
+      "col_2": "Kannur",
+      "col_3": "",
+      "Area (ha)": "",
+      "col_5": "15",
+      "Cost (in lakhs)": "1.23",
+      "col_7": ""
+    },
+    {
+      "District": "Kasargod",
+      "col_2": "",
+      "col_3": "",
+      "Area (ha)": "15",
+      "col_5": "",
+      "Cost (in lakhs)": "1.23",
+      "col_7": ""
+    },
+    {
+      "District": "",
+      "col_2": "Total",
+      "col_3": "",
+      "Area (ha)": "",
+      "col_5": "3023 ha",
+      "Cost (in lakhs)": "247.886",
+      "col_7": ""
+    }
+  ],
+  "qualifiers": {
+    "currency": "not_detected",
+    "units": "not_detected",
+    "financial_year": "not_specified",
+    "allocation_or_expenditure": "unspecified",
+    "estimate_or_approved": "unspecified",
+    "location_hint": "Ernakulam",
+    "footnotes_present": "none_detected"
+  },
+  "limitations": "Automated table extraction requires human verification of financial figures, units, and multi-page continuity."
+}

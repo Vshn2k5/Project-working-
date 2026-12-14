@@ -1,0 +1,63 @@
+{
+  "table_id": "TBL-c2a281d49e0b",
+  "original_document_id": "DOC-49e4190f4271620b",
+  "original_filename": "kerala_floods_2018_memorandum_1.pdf",
+  "page_number": 18,
+  "extractor_used": "pymupdf_native_find_tables",
+  "approval_status": "requires_human_review",
+  "evidence_nature": "structured_table_derived_evidence",
+  "headers": [
+    "District",
+    "",
+    "",
+    "No of breeches",
+    "",
+    "",
+    "Area affected (ha)",
+    "",
+    "",
+    "Total (in lakhs)",
+    "",
+    ""
+  ],
+  "rows": [
+    {
+      "District": "",
+      "col_2": "Alappuzha",
+      "col_3": "",
+      "No of breeches": "",
+      "col_5": "61",
+      "col_6": "",
+      "Area affected (ha)": "",
+      "col_8": "13087.75",
+      "col_9": "",
+      "Total (in lakhs)": "",
+      "col_11": "1000",
+      "col_12": ""
+    },
+    {
+      "District": "Total",
+      "col_2": "",
+      "col_3": "",
+      "No of breeches": "61",
+      "col_5": "",
+      "col_6": "",
+      "Area affected (ha)": "13087.75",
+      "col_8": "",
+      "col_9": "",
+      "Total (in lakhs)": "1000",
+      "col_11": "",
+      "col_12": ""
+    }
+  ],
+  "qualifiers": {
+    "currency": "Rs",
+    "units": "not_detected",
+    "financial_year": "not_specified",
+    "allocation_or_expenditure": "unspecified",
+    "estimate_or_approved": "unspecified",
+    "location_hint": "Ernakulam",
+    "footnotes_present": "none_detected"
+  },
+  "limitations": "Automated table extraction requires human verification of financial figures, units, and multi-page continuity."
+}

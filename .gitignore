@@ -1,0 +1,74 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables, credentials, keys, and tokens
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.kdbx
+*.token
+.tokens/
+*credentials*.json
+*secret*.json
+service-account*.json
+.netrc
+
+# Model checkpoints and large weights
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.onnx
+Oracle_Models/
+
+# Temporary deployment packages and runtime logs
+artifacts/
+*.zip
+*.tar.gz
+*.tgz
+*.log
+vllm_server*.log
+tmp/
+*.tmp
+
+# VS Code local settings
+.vscode/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter Notebook checkpoints and transient exports
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Build artifacts & Frontend dependencies
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+build/
+dist/
+*.egg-info/
+
+# OS-generated files
+.DS_Store
+Thumbs.db

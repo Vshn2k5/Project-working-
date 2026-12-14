@@ -1,0 +1,105 @@
+{
+  "table_id": "TBL-0b7daaa2303d",
+  "original_document_id": "DOC-49e4190f4271620b",
+  "original_filename": "kerala_floods_2018_memorandum_1.pdf",
+  "page_number": 6,
+  "extractor_used": "pymupdf_native_find_tables",
+  "approval_status": "requires_human_review",
+  "evidence_nature": "structured_table_derived_evidence",
+  "headers": [
+    "",
+    "Idukki",
+    "2385.1",
+    "1463.7",
+    "62.95"
+  ],
+  "rows": [
+    {
+      "col_1": "",
+      "Idukki": "Myladumpara",
+      "2385.1": "1318.8",
+      "1463.7": "1463.7",
+      "62.95": "-9.90"
+    },
+    {
+      "col_1": "Pathanamthit ta",
+      "Idukki": "Konni",
+      "2385.1": "1276.9",
+      "1463.7": "1111.4",
+      "62.95": "14.89"
+    },
+    {
+      "col_1": "",
+      "Idukki": "Kurudamannil",
+      "2385.1": "968.5",
+      "1463.7": "1111.4",
+      "62.95": "-12.86"
+    },
+    {
+      "col_1": "Kollam",
+      "Idukki": "Kollam",
+      "2385.1": "680.4",
+      "1463.7": "867.4",
+      "62.95": "-21.56"
+    },
+    {
+      "col_1": "",
+      "Idukki": "Aryankavu",
+      "2385.1": "796.2",
+      "1463.7": "867.4",
+      "62.95": "-8.21"
+    },
+    {
+      "col_1": "",
+      "Idukki": "Punalur",
+      "2385.1": "961.9",
+      "1463.7": "867.4",
+      "62.95": "10.89"
+    },
+    {
+      "col_1": "Trivandrum",
+      "Idukki": "Trv City",
+      "2385.1": "630.9",
+      "1463.7": "575.8",
+      "62.95": "9.57"
+    },
+    {
+      "col_1": "",
+      "Idukki": "Trv AP",
+      "2385.1": "677.71",
+      "1463.7": "575.8",
+      "62.95": "17.70"
+    },
+    {
+      "col_1": "",
+      "Idukki": "Nedumangad",
+      "2385.1": "624",
+      "1463.7": "575.8",
+      "62.95": "8.37"
+    },
+    {
+      "col_1": "",
+      "Idukki": "Neyyattinkara",
+      "2385.1": "533.8",
+      "1463.7": "575.8",
+      "62.95": "-7.29"
+    },
+    {
+      "col_1": "",
+      "Idukki": "Varkala",
+      "2385.1": "509",
+      "1463.7": "575.8",
+      "62.95": "-11.60"
+    }
+  ],
+  "qualifiers": {
+    "currency": "not_detected",
+    "units": "not_detected",
+    "financial_year": "not_specified",
+    "allocation_or_expenditure": "unspecified",
+    "estimate_or_approved": "unspecified",
+    "location_hint": "Kerala",
+    "footnotes_present": "none_detected"
+  },
+  "limitations": "Automated table extraction requires human verification of financial figures, units, and multi-page continuity."
+}

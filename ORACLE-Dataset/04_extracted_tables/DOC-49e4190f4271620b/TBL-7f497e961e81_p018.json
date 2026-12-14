@@ -1,0 +1,120 @@
+{
+  "table_id": "TBL-7f497e961e81",
+  "original_document_id": "DOC-49e4190f4271620b",
+  "original_filename": "kerala_floods_2018_memorandum_1.pdf",
+  "page_number": 18,
+  "extractor_used": "pymupdf_native_find_tables",
+  "approval_status": "requires_human_review",
+  "evidence_nature": "structured_table_derived_evidence",
+  "headers": [
+    "",
+    "Ernakulam",
+    "",
+    "",
+    "589.72",
+    "",
+    "",
+    "81.776",
+    ""
+  ],
+  "rows": [
+    {
+      "col_1": "Thrissur",
+      "Ernakulam": "",
+      "col_3": "",
+      "col_4": "812.82",
+      "589.72": "",
+      "col_6": "",
+      "col_7": "109.506",
+      "81.776": "",
+      "col_9": ""
+    },
+    {
+      "col_1": "",
+      "Ernakulam": "Palakkad",
+      "col_3": "",
+      "col_4": "",
+      "589.72": "2140.57",
+      "col_6": "",
+      "col_7": "",
+      "81.776": "289.540",
+      "col_9": ""
+    },
+    {
+      "col_1": "Malappuram",
+      "Ernakulam": "",
+      "col_3": "",
+      "col_4": "1020.50",
+      "589.72": "",
+      "col_6": "",
+      "col_7": "118.774",
+      "81.776": "",
+      "col_9": ""
+    },
+    {
+      "col_1": "",
+      "Ernakulam": "Kozhikode",
+      "col_3": "",
+      "col_4": "",
+      "589.72": "278.17",
+      "col_6": "",
+      "col_7": "",
+      "81.776": "39.073",
+      "col_9": ""
+    },
+    {
+      "col_1": "Wayanad",
+      "Ernakulam": "",
+      "col_3": "",
+      "col_4": "541.04",
+      "589.72": "",
+      "col_6": "",
+      "col_7": "68.199",
+      "81.776": "",
+      "col_9": ""
+    },
+    {
+      "col_1": "",
+      "Ernakulam": "Kannur",
+      "col_3": "",
+      "col_4": "",
+      "589.72": "294.87",
+      "col_6": "",
+      "col_7": "",
+      "81.776": "41.043",
+      "col_9": ""
+    },
+    {
+      "col_1": "Kasargode",
+      "Ernakulam": "",
+      "col_3": "",
+      "col_4": "110.08",
+      "589.72": "",
+      "col_6": "",
+      "col_7": "17.814",
+      "81.776": "",
+      "col_9": ""
+    },
+    {
+      "col_1": "",
+      "Ernakulam": "Total",
+      "col_3": "",
+      "col_4": "",
+      "589.72": "27359.135",
+      "col_6": "",
+      "col_7": "",
+      "81.776": "3726.118",
+      "col_9": ""
+    }
+  ],
+  "qualifiers": {
+    "currency": "Rs",
+    "units": "not_detected",
+    "financial_year": "not_specified",
+    "allocation_or_expenditure": "unspecified",
+    "estimate_or_approved": "unspecified",
+    "location_hint": "Ernakulam",
+    "footnotes_present": "none_detected"
+  },
+  "limitations": "Automated table extraction requires human verification of financial figures, units, and multi-page continuity."
+}

@@ -1,0 +1,191 @@
+{
+  "table_id": "TBL-92a202196265",
+  "original_document_id": "DOC-49e4190f4271620b",
+  "original_filename": "kerala_floods_2018_memorandum_1.pdf",
+  "page_number": 14,
+  "extractor_used": "pymupdf_native_find_tables",
+  "approval_status": "requires_human_review",
+  "evidence_nature": "structured_table_derived_evidence",
+  "headers": [
+    "Table 2: District wise human fatalities",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "rows": [
+    {
+      "Table 2: District wise human fatalities": "",
+      "col_2": "District",
+      "col_3": "",
+      "col_4": "",
+      "col_5": "Fatalities",
+      "col_6": "",
+      "col_7": "",
+      "col_8": "Total @ ₹4 lakhs"
+    },
+    {
+      "Table 2: District wise human fatalities": "Thiruvananthapuram",
+      "col_2": "",
+      "col_3": "",
+      "col_4": "7",
+      "col_5": "",
+      "col_6": "",
+      "col_7": "28",
+      "col_8": ""
+    },
+    {
+      "Table 2: District wise human fatalities": "",
+      "col_2": "Kollam",
+      "col_3": "",
+      "col_4": "",
+      "col_5": "3",
+      "col_6": "",
+      "col_7": "",
+      "col_8": "12"
+    },
+    {
+      "Table 2: District wise human fatalities": "Pathanamthitta",
+      "col_2": "",
+      "col_3": "",
+      "col_4": "8",
+      "col_5": "",
+      "col_6": "",
+      "col_7": "32",
+      "col_8": ""
+    },
+    {
+      "Table 2: District wise human fatalities": "",
+      "col_2": "Alappuzha",
+      "col_3": "",
+      "col_4": "",
+      "col_5": "12",
+      "col_6": "",
+      "col_7": "",
+      "col_8": "48"
+    },
+    {
+      "Table 2: District wise human fatalities": "Kottayam",
+      "col_2": "",
+      "col_3": "",
+      "col_4": "9",
+      "col_5": "",
+      "col_6": "",
+      "col_7": "36",
+      "col_8": ""
+    },
+    {
+      "Table 2: District wise human fatalities": "",
+      "col_2": "Idukki",
+      "col_3": "",
+      "col_4": "",
+      "col_5": "5",
+      "col_6": "",
+      "col_7": "",
+      "col_8": "20"
+    },
+    {
+      "Table 2: District wise human fatalities": "Ernakulam",
+      "col_2": "",
+      "col_3": "",
+      "col_4": "6",
+      "col_5": "",
+      "col_6": "",
+      "col_7": "24",
+      "col_8": ""
+    },
+    {
+      "Table 2: District wise human fatalities": "",
+      "col_2": "Thrissur",
+      "col_3": "",
+      "col_4": "",
+      "col_5": "11",
+      "col_6": "",
+      "col_7": "",
+      "col_8": "44"
+    },
+    {
+      "Table 2: District wise human fatalities": "Palakkad",
+      "col_2": "",
+      "col_3": "",
+      "col_4": "4",
+      "col_5": "",
+      "col_6": "",
+      "col_7": "16",
+      "col_8": ""
+    },
+    {
+      "Table 2: District wise human fatalities": "",
+      "col_2": "Malappuram",
+      "col_3": "",
+      "col_4": "",
+      "col_5": "13",
+      "col_6": "",
+      "col_7": "",
+      "col_8": "52"
+    },
+    {
+      "Table 2: District wise human fatalities": "Kozhikode",
+      "col_2": "",
+      "col_3": "",
+      "col_4": "21",
+      "col_5": "",
+      "col_6": "",
+      "col_7": "84",
+      "col_8": ""
+    },
+    {
+      "Table 2: District wise human fatalities": "",
+      "col_2": "Wayanad",
+      "col_3": "",
+      "col_4": "",
+      "col_5": "5",
+      "col_6": "",
+      "col_7": "",
+      "col_8": "20"
+    },
+    {
+      "Table 2: District wise human fatalities": "Kannur",
+      "col_2": "",
+      "col_3": "",
+      "col_4": "22",
+      "col_5": "",
+      "col_6": "",
+      "col_7": "88",
+      "col_8": ""
+    },
+    {
+      "Table 2: District wise human fatalities": "",
+      "col_2": "Kasargode",
+      "col_3": "",
+      "col_4": "",
+      "col_5": "12",
+      "col_6": "",
+      "col_7": "",
+      "col_8": "48"
+    },
+    {
+      "Table 2: District wise human fatalities": "Total",
+      "col_2": "",
+      "col_3": "",
+      "col_4": "138",
+      "col_5": "",
+      "col_6": "",
+      "col_7": "552",
+      "col_8": ""
+    }
+  ],
+  "qualifiers": {
+    "currency": "not_detected",
+    "units": "not_detected",
+    "financial_year": "not_specified",
+    "allocation_or_expenditure": "unspecified",
+    "estimate_or_approved": "unspecified",
+    "location_hint": "Ernakulam",
+    "footnotes_present": "none_detected"
+  },
+  "limitations": "Automated table extraction requires human verification of financial figures, units, and multi-page continuity."
+}

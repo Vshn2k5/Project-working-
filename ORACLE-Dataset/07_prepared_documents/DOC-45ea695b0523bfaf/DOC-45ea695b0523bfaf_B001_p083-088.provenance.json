@@ -1,0 +1,52 @@
+{
+  "prepared_document_id": "DOC-ca9921d2f2a525bd",
+  "prepared_relative_path": "07_prepared_documents/DOC-45ea695b0523bfaf/DOC-45ea695b0523bfaf_B001_p083-088.pdf",
+  "prepared_document_hash": "ca9921d2f2a525bdf5df828d761664478b7e83cb5272b3273ce0f832d7f620f2",
+  "original_document_id": "DOC-45ea695b0523bfaf",
+  "original_document_hash": "45ea695b0523bfaf2aad57dc79c8b8fd5cdd6d84a47b73fca7bf14590e1458fe",
+  "original_publisher": "Kerala State Disaster Management Authority (KSDMA)",
+  "original_source_url": "https://sdma.kerala.gov.in/wp-content/uploads/2026/06/Orange-Book-of-Disaster-Management-2026_WithSECEdits-2026.pdf",
+  "original_pdf_pages": "83,84,85,86,87,88",
+  "printed_page_labels": "",
+  "prepared_page_indices": "1,2,3,4,5,6",
+  "section_ids": "range_1_p83-88",
+  "table_or_figure_ids": "",
+  "processing_method": "pymupdf_split:explicit_page_ranges",
+  "evidence_nature": "verbatim_original_text",
+  "is_verbatim_original_quotation": true,
+  "transformation_history": "registered(DOC-45ea695b0523bfaf) -> audited -> split_batch(B001)",
+  "validation_status": "requires_review",
+  "reviewer_ref": "",
+  "page_mappings": [
+    {
+      "prepared_page_1based": 1,
+      "original_page_1based": 83,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 2,
+      "original_page_1based": 84,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 3,
+      "original_page_1based": 85,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 4,
+      "original_page_1based": 86,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 5,
+      "original_page_1based": 87,
+      "printed_page_label": ""
+    },
+    {
+      "prepared_page_1based": 6,
+      "original_page_1based": 88,
+      "printed_page_label": ""
+    }
+  ]
+}

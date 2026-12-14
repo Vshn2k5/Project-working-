@@ -1,0 +1,34 @@
+{
+  "schema_version": "oracle-spatial-registry-1.0",
+  "generated_at": "2026-12-04T02:17:10+00:00",
+  "qgis_process_path": null,
+  "geopandas_available": false,
+  "pyogrio_available": false,
+  "rasterio_available": false,
+  "qgis_instructions": "06_spatial_analysis/QGIS_WORKFLOW.md",
+  "registered_dataset_count": 1,
+  "datasets": [
+    {
+      "spatial_dataset_id": "GIS-4d1313f23495",
+      "dataset_name": "ksdma_flood_probability_report_2022",
+      "dataset_role": "unknown",
+      "risk_dimension": "unknown",
+      "relative_path": "01_raw/gis/ksdma_flood_probability_report_2022.pdf",
+      "file_hash": "11976ae741ff3e6a306ad67d99a93b2ed1b13577f803b807daa3220d3c3f672e",
+      "source_authority": "unknown",
+      "license_and_permitted_use": "unknown",
+      "crs": "unknown",
+      "geographic_coverage": "unknown",
+      "spatial_resolution": "unknown",
+      "publication_date": "unknown",
+      "flood_scenario": "unknown",
+      "return_period": "unknown",
+      "boundary_version": "unknown",
+      "units": "unknown",
+      "known_limitations": "Metadata sidecar missing or incomplete",
+      "validation_status": "requires_review",
+      "validation_errors": "MISSING_REQUIRED_METADATA:source_authority; MISSING_REQUIRED_METADATA:license_and_permitted_use; MISSING_REQUIRED_METADATA:crs; MISSING_REQUIRED_METADATA:geographic_coverage; MISSING_REQUIRED_METADATA:spatial_resolution; MISSING_REQUIRED_METADATA:publication_date; MISSING_REQUIRED_METADATA:flood_scenario; MISSING_REQUIRED_METADATA:return_period; MISSING_REQUIRED_METADATA:boundary_version; MISSING_REQUIRED_METADATA:units; MISSING_REQUIRED_METADATA:known_limitations; INVALID_RISK_DIMENSION: expected one of ['exposure', 'hazard', 'overall_risk', 'vulnerability'], got ''"
+    }
+  ],
+  "imported_companion": null
+}

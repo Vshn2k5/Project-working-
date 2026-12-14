@@ -1,0 +1,126 @@
+{
+  "table_id": "TBL-df9725b54db9",
+  "original_document_id": "DOC-49e4190f4271620b",
+  "original_filename": "kerala_floods_2018_memorandum_1.pdf",
+  "page_number": 4,
+  "extractor_used": "pymupdf_native_find_tables",
+  "approval_status": "requires_human_review",
+  "evidence_nature": "structured_table_derived_evidence",
+  "headers": [
+    "District",
+    "Actual Rainfall (mm)",
+    "Normal Rainfall (mm)",
+    "Departure (%)",
+    ""
+  ],
+  "rows": [
+    {
+      "District": "Kannur",
+      "Actual Rainfall (mm)": "1979.32",
+      "Normal Rainfall (mm)": "1934.2",
+      "Departure (%)": "2.33",
+      "col_5": "Normal"
+    },
+    {
+      "District": "Kasargod",
+      "Actual Rainfall (mm)": "1832.1",
+      "Normal Rainfall (mm)": "2139.1",
+      "Departure (%)": "-14.35",
+      "col_5": "Normal"
+    },
+    {
+      "District": "Kozhikode",
+      "Actual Rainfall (mm)": "2084.6",
+      "Normal Rainfall (mm)": "1878.8",
+      "Departure (%)": "10.95",
+      "col_5": "Normal"
+    },
+    {
+      "District": "Wayanad",
+      "Actual Rainfall (mm)": "1788.6",
+      "Normal Rainfall (mm)": "1836",
+      "Departure (%)": "-2.58",
+      "col_5": "Normal"
+    },
+    {
+      "District": "Malappuram",
+      "Actual Rainfall (mm)": "1684.27",
+      "Normal Rainfall (mm)": "1472.8",
+      "Departure (%)": "14.36",
+      "col_5": "Normal"
+    },
+    {
+      "District": "Palakkad",
+      "Actual Rainfall (mm)": "1453.8",
+      "Normal Rainfall (mm)": "1072.9",
+      "Departure (%)": "35.50",
+      "col_5": "Excess"
+    },
+    {
+      "District": "Thrissur",
+      "Actual Rainfall (mm)": "1293.01",
+      "Normal Rainfall (mm)": "1498.5",
+      "Departure (%)": "-13.71",
+      "col_5": "Normal"
+    },
+    {
+      "District": "Ernakulam",
+      "Actual Rainfall (mm)": "1646.58",
+      "Normal Rainfall (mm)": "1384",
+      "Departure (%)": "18.97",
+      "col_5": "Normal"
+    },
+    {
+      "District": "Alappuzha",
+      "Actual Rainfall (mm)": "1203.03",
+      "Normal Rainfall (mm)": "1141.5",
+      "Departure (%)": "5.39",
+      "col_5": "Normal"
+    },
+    {
+      "District": "Kottayam",
+      "Actual Rainfall (mm)": "1472.85",
+      "Normal Rainfall (mm)": "1260.7",
+      "Departure (%)": "16.83",
+      "col_5": "Normal"
+    },
+    {
+      "District": "Idukki",
+      "Actual Rainfall (mm)": "2152.92",
+      "Normal Rainfall (mm)": "1463.7",
+      "Departure (%)": "47.09",
+      "col_5": "Excess"
+    },
+    {
+      "District": "Pathanamthitta",
+      "Actual Rainfall (mm)": "1122.7",
+      "Normal Rainfall (mm)": "1111.4",
+      "Departure (%)": "1.02",
+      "col_5": "Normal"
+    },
+    {
+      "District": "Kollam",
+      "Actual Rainfall (mm)": "812.83",
+      "Normal Rainfall (mm)": "867.4",
+      "Departure (%)": "-6.29",
+      "col_5": "Normal"
+    },
+    {
+      "District": "Trivandrum",
+      "Actual Rainfall (mm)": "595.08",
+      "Normal Rainfall (mm)": "575.8",
+      "Departure (%)": "3.35",
+      "col_5": "Normal"
+    }
+  ],
+  "qualifiers": {
+    "currency": "not_detected",
+    "units": "mm",
+    "financial_year": "not_specified",
+    "allocation_or_expenditure": "unspecified",
+    "estimate_or_approved": "unspecified",
+    "location_hint": "Ernakulam, Kerala",
+    "footnotes_present": "none_detected"
+  },
+  "limitations": "Automated table extraction requires human verification of financial figures, units, and multi-page continuity."
+}

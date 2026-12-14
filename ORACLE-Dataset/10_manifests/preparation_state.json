@@ -1,0 +1,271 @@
+{
+  "schema_version": "oracle-dataset-state-1.0",
+  "updated_at": "2026-12-04T02:19:52+00:00",
+  "stages": {
+    "register": {
+      "status": "completed",
+      "signature": "40c5e833e0849341cc9d398cf50e963b406ddc8789885b1850c3f8804a323df5",
+      "timestamp": "2026-12-04T01:27:16+00:00",
+      "duration_seconds": 20.7612,
+      "tool_versions": {
+        "python": "3.13.14",
+        "pymupdf": "2.2",
+        "pandas": "3.1.2",
+        "openpyxl": "3.1.5",
+        "tesseract": null,
+        "ocrmypdf": null,
+        "docling": null,
+        "qgis_process": null
+      },
+      "outputs": [
+        "D:\\Project_new\\ORACLE-Dataset\\10_manifests\\document_manifest.json",
+        "D:\\Project_new\\ORACLE-Dataset\\10_manifests\\document_manifest.csv"
+      ],
+      "errors": [],
+      "details": {
+        "config": {
+          "scope": "all"
+        }
+      }
+    },
+    "audit": {
+      "status": "completed",
+      "signature": "91e3010f46c2b41fc3cef45998c5d00968ff6266742f367ad9fbd0719765f246",
+      "timestamp": "2026-12-04T02:10:08+00:00",
+      "duration_seconds": 55.8581,
+      "tool_versions": {
+        "python": "3.13.14",
+        "pymupdf": "2.2",
+        "pandas": "3.1.2",
+        "openpyxl": "3.1.5",
+        "tesseract": null,
+        "ocrmypdf": null,
+        "docling": null,
+        "qgis_process": null
+      },
+      "outputs": [
+        "D:\\Project_new\\ORACLE-Dataset\\02_document_audit\\document_audit.json",
+        "D:\\Project_new\\ORACLE-Dataset\\02_document_audit\\page_audit.csv"
+      ],
+      "errors": [],
+      "details": {
+        "config": {
+          "doc_ids": null
+        }
+      }
+    },
+    "curate": {
+      "status": "completed",
+      "signature": "bb61a1b6558e5b824d92ca942fcc78c127104c757f5d7218c65a063f478d38dd",
+      "timestamp": "2026-12-04T02:10:33+00:00",
+      "duration_seconds": 23.6509,
+      "tool_versions": {
+        "python": "3.13.14",
+        "pymupdf": "2.2",
+        "pandas": "3.1.2",
+        "openpyxl": "3.1.5",
+        "tesseract": null,
+        "ocrmypdf": null,
+        "docling": null,
+        "qgis_process": null
+      },
+      "outputs": [
+        "D:\\Project_new\\ORACLE-Dataset\\10_manifests\\curation_manifest.json",
+        "D:\\Project_new\\ORACLE-Dataset\\10_manifests\\curation_manifest.csv"
+      ],
+      "errors": [],
+      "details": {
+        "config": {
+          "doc_ids": null
+        }
+      }
+    },
+    "split": {
+      "status": "completed",
+      "signature": "2e3d74d465ca16c7425643ee3ac5c23f900d0bd62696adc31f97ff82eee85c40",
+      "timestamp": "2026-12-04T02:19:38+00:00",
+      "duration_seconds": 5.0606,
+      "tool_versions": {
+        "python": "3.13.14",
+        "pymupdf": "2.2",
+        "pandas": "3.1.2",
+        "openpyxl": "3.1.5",
+        "tesseract": null,
+        "ocrmypdf": null,
+        "docling": null,
+        "qgis_process": null
+      },
+      "outputs": [
+        "D:\\Project_new\\ORACLE-Dataset\\07_prepared_documents\\split_batches_manifest.json"
+      ],
+      "errors": [],
+      "details": {
+        "config": {
+          "doc_ids": null,
+          "max_pages": 50,
+          "ranges": null,
+          "doc_ranges": {
+            "DOC-e0f6bf43b9108642": "18-20,26-34,36-40",
+            "DOC-49e4190f4271620b": "3-4,14-19,45-46",
+            "DOC-a86344108039e891": "16-26,28-35",
+            "DOC-45ea695b0523bfaf": "83-88",
+            "DOC-32b34c66222187a3": "31-45"
+          }
+        }
+      }
+    },
+    "tables": {
+      "status": "completed",
+      "signature": "766db2c78681fcd3b934fa7a8ef34740b9d6279faeef97e6e4e3061a43e736cf",
+      "timestamp": "2026-12-04T02:16:28+00:00",
+      "duration_seconds": 20.8534,
+      "tool_versions": {
+        "python": "3.13.14",
+        "pymupdf": "2.2",
+        "pandas": "3.1.2",
+        "openpyxl": "3.1.5",
+        "tesseract": null,
+        "ocrmypdf": null,
+        "docling": null,
+        "qgis_process": null
+      },
+      "outputs": [
+        "D:\\Project_new\\ORACLE-Dataset\\04_extracted_tables\\table_manifest.json"
+      ],
+      "errors": [],
+      "details": {
+        "config": {
+          "doc_ids": [
+            "DOC-49e4190f4271620b"
+          ]
+        }
+      }
+    },
+    "visual": {
+      "status": "completed",
+      "signature": "b9470406439c77997102527e69db920583498ef8050e63c1c27e3b7599cd579a",
+      "timestamp": "2026-12-04T02:17:07+00:00",
+      "duration_seconds": 37.8151,
+      "tool_versions": {
+        "python": "3.13.14",
+        "pymupdf": "2.2",
+        "pandas": "3.1.2",
+        "openpyxl": "3.1.5",
+        "tesseract": null,
+        "ocrmypdf": null,
+        "docling": null,
+        "qgis_process": null
+      },
+      "outputs": [
+        "D:\\Project_new\\ORACLE-Dataset\\05_visual_evidence\\visual_evidence_manifest.json"
+      ],
+      "errors": [],
+      "details": {
+        "config": {
+          "doc_ids": [
+            "DOC-49e4190f4271620b",
+            "DOC-3586e30c88620e80"
+          ]
+        }
+      }
+    },
+    "spatial": {
+      "status": "completed",
+      "signature": "85f9fc0dc90cbde10d23f5951dfe7dbf510ca2de0d12308d234f35b454899a8b",
+      "timestamp": "2026-12-04T02:17:10+00:00",
+      "duration_seconds": 1.9985,
+      "tool_versions": {
+        "python": "3.13.14",
+        "pymupdf": "2.2",
+        "pandas": "3.1.2",
+        "openpyxl": "3.1.5",
+        "tesseract": null,
+        "ocrmypdf": null,
+        "docling": null,
+        "qgis_process": null
+      },
+      "outputs": [
+        "D:\\Project_new\\ORACLE-Dataset\\06_spatial_analysis\\spatial_registry.json"
+      ],
+      "errors": [],
+      "details": {
+        "config": {
+          "import_csv": ""
+        }
+      }
+    },
+    "provenance": {
+      "status": "completed",
+      "signature": "f7c04928388370f3c2fcea6013fc462bc8f3a29391b45d0f0f39942c4c1f3dad",
+      "timestamp": "2026-12-04T02:19:42+00:00",
+      "duration_seconds": 2.6301,
+      "tool_versions": {
+        "python": "3.13.14",
+        "pymupdf": "2.2",
+        "pandas": "3.1.2",
+        "openpyxl": "3.1.5",
+        "tesseract": null,
+        "ocrmypdf": null,
+        "docling": null,
+        "qgis_process": null
+      },
+      "outputs": [
+        "D:\\Project_new\\ORACLE-Dataset\\10_manifests\\provenance_manifest.json"
+      ],
+      "errors": [],
+      "details": {
+        "config": {}
+      }
+    },
+    "validate": {
+      "status": "completed",
+      "signature": "2ec95030343bdd53669945cc0c5c486ca0bc39e790b60196318df7fce9bc0dc5",
+      "timestamp": "2026-12-04T02:17:22+00:00",
+      "duration_seconds": 8.0956,
+      "tool_versions": {
+        "python": "3.13.14",
+        "pymupdf": "2.2",
+        "pandas": "3.1.2",
+        "openpyxl": "3.1.5",
+        "tesseract": null,
+        "ocrmypdf": null,
+        "docling": null,
+        "qgis_process": null
+      },
+      "outputs": [
+        "D:\\Project_new\\ORACLE-Dataset\\10_manifests\\approval_manifest.json"
+      ],
+      "errors": [],
+      "details": {
+        "config": {
+          "export_ready": false
+        }
+      }
+    },
+    "export-ready": {
+      "status": "completed",
+      "signature": "b19e1d42e78805aa98e98acab2ab2f738eea6137007790e5b7d380e0840cf48d",
+      "timestamp": "2026-12-04T02:19:52+00:00",
+      "duration_seconds": 3.2201,
+      "tool_versions": {
+        "python": "3.13.14",
+        "pymupdf": "2.2",
+        "pandas": "3.1.2",
+        "openpyxl": "3.1.5",
+        "tesseract": null,
+        "ocrmypdf": null,
+        "docling": null,
+        "qgis_process": null
+      },
+      "outputs": [
+        "D:\\Project_new\\ORACLE-Dataset\\10_manifests\\approval_manifest.json"
+      ],
+      "errors": [],
+      "details": {
+        "config": {
+          "export_ready": true
+        }
+      }
+    }
+  }
+}

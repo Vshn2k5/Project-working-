@@ -1,0 +1,98 @@
+{
+  "table_id": "TBL-2f2df303fabe",
+  "original_document_id": "DOC-49e4190f4271620b",
+  "original_filename": "kerala_floods_2018_memorandum_1.pdf",
+  "page_number": 17,
+  "extractor_used": "pymupdf_native_find_tables",
+  "approval_status": "requires_human_review",
+  "evidence_nature": "structured_table_derived_evidence",
+  "headers": [
+    "District",
+    "",
+    "",
+    ">33% crop loss extent (ha)",
+    "",
+    "",
+    "Loss (in lakhs) as per norms",
+    "",
+    ""
+  ],
+  "rows": [
+    {
+      "District": "",
+      "col_2": "Thiruvananthapuram",
+      "col_3": "",
+      ">33% crop loss extent (ha)": "",
+      "col_5": "325.59",
+      "col_6": "",
+      "Loss (in lakhs) as per norms": "",
+      "col_8": "41.778",
+      "col_9": ""
+    },
+    {
+      "District": "Kollam",
+      "col_2": "",
+      "col_3": "",
+      ">33% crop loss extent (ha)": "354.87",
+      "col_5": "",
+      "col_6": "",
+      "Loss (in lakhs) as per norms": "46.138",
+      "col_8": "",
+      "col_9": ""
+    },
+    {
+      "District": "",
+      "col_2": "Pathanamthitta",
+      "col_3": "",
+      ">33% crop loss extent (ha)": "",
+      "col_5": "91.53",
+      "col_6": "",
+      "Loss (in lakhs) as per norms": "",
+      "col_8": "10.355",
+      "col_9": ""
+    },
+    {
+      "District": "Alappuzha",
+      "col_2": "",
+      "col_3": "",
+      ">33% crop loss extent (ha)": "13087.75",
+      "col_5": "",
+      "col_6": "",
+      "Loss (in lakhs) as per norms": "1752.677",
+      "col_8": "",
+      "col_9": ""
+    },
+    {
+      "District": "",
+      "col_2": "Kottayam",
+      "col_3": "",
+      ">33% crop loss extent (ha)": "",
+      "col_5": "5103.46",
+      "col_6": "",
+      "Loss (in lakhs) as per norms": "",
+      "col_8": "665.259",
+      "col_9": ""
+    },
+    {
+      "District": "Idukki",
+      "col_2": "",
+      "col_3": "",
+      ">33% crop loss extent (ha)": "2608.17",
+      "col_5": "",
+      "col_6": "",
+      "Loss (in lakhs) as per norms": "444.186",
+      "col_8": "",
+      "col_9": ""
+    }
+  ],
+  "qualifiers": {
+    "currency": "not_detected",
+    "units": "not_detected",
+    "financial_year": "not_specified",
+    "allocation_or_expenditure": "unspecified",
+    "estimate_or_approved": "unspecified",
+    "location_hint": "Ernakulam",
+    "footnotes_present": "none_detected"
+  },
+  "limitations": "Automated table extraction requires human verification of financial figures, units, and multi-page continuity."
+}
